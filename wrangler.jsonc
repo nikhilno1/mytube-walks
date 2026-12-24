@@ -1,0 +1,6 @@
+{
+  // The name must match the Worker in the Cloudflare dashboard, or the build fails.
+  "name": "mytube-walks",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public", "not_found_handling": "404-page" }
+}
